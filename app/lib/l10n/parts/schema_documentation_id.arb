@@ -1,0 +1,8 @@
+{
+  "@@locale": "id",
+  "schemaDocumentationTitle": "Field descriptions",
+  "schemaDocumentationOverview": "Overview",
+  "schemaDocumentationEach": "Each item",
+  "schemaDocumentationPosition": "Item {position}",
+  "schemaDocumentationOption": "Option {option}"
+}

@@ -1,0 +1,10 @@
+{
+  "@@locale": "id",
+  "modeSheetTitle": "Mode",
+  "modeKeyTooltip": "Ganti mode",
+  "modeWork": "Kerja",
+  "modeWorkSubtitle": "Selesaikan pekerjaan dengan DSH",
+  "modeCompanionShort": "Pendamping",
+  "modeTavernSubtitle": "Impor kartu karakter dan mulai cerita",
+  "modeStartup": "Buka saat aplikasi dimulai"
+}

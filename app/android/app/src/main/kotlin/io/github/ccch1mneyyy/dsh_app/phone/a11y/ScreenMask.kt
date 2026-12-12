@@ -15,8 +15,16 @@ object ScreenMask {
     // l10n:keep model masking format
     private val notCardContext = listOf("订单", "单号", "运单", "物流", "快递", "编号", "流水", "交易号", "条码", "序列号", "No.", "NO.")
 
+    /** Indonesian NIK: 16 digits, region(6) + birth DDMMYY (female day +40) + sequence(4). */
+    private val nikNumber = Regex("(?<![0-9A-Za-z])[0-9]{6}(?:0[1-9]|[12][0-9]|3[01]|4[1-9]|5[0-9]|6[0-9]|7[01])(?:0[1-9]|1[0-2])[0-9]{6}(?![0-9A-Za-z])")
+
     fun mask(text: String): String {
         if (text.length < 15 || text.count { it.isDigit() } < 15) return text
+        val nikMasked = nikNumber.replace(text) { m -> "«NIK ****${m.value.takeLast(4)}»" }
+        return maskCardsAndIds(nikMasked)
+    }
+
+    private fun maskCardsAndIds(text: String): String {
         val ids = idNumber.replace(text) { m ->
             // l10n:keep model masking format
             if (idChecksumOk(m.value)) "«身份证 ****${m.value.takeLast(4).uppercase()}»" else m.value

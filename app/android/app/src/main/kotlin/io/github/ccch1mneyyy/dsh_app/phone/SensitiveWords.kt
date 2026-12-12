@@ -12,6 +12,11 @@ object SensitiveWords {
         "发送", "发布", "提交", "支付", "付款", "购买", "下单", "转账", "发红包", "塞钱进红包",
         // l10n:keep external UI matcher
         "删除", "清空", "卸载", "注销", "退出登录", "授权", "拨打",
+        // Indonesian (mod): whole-label edge matching applies as above.
+        "kirim", "terbitkan", "unggah", "bayar", "pembayaran", "beli", "transfer",
+        "tarik tunai", "top up", "isi saldo", "cairkan", "pinjam", "ajukan pinjaman",
+        "hapus", "kosongkan", "keluar", "setujui", "konfirmasi", "checkout",
+        "bayar sekarang", "beli sekarang", "lanjutkan pembayaran", "telepon",
     )
 
     /**
@@ -20,9 +25,12 @@ object SensitiveWords {
      */
     private val irreversible = listOf(
         "支付", "付款", "购买", "下单", "转账", "删除", "清空", "卸载", "注销", // l10n:keep external UI matcher
+        "bayar", "pembayaran", "beli", "transfer", "hapus", "top up", "isi saldo",
+        "cairkan", "tarik tunai", "checkout",
     )
     private val nounAfter = listOf(
         "宝", "记录", "明细", "历史", "详情", "方式", "设置", "管理", "搜索", // l10n:keep external UI matcher
+        " riwayat", " detail", " metode", " pengaturan", " pencarian", " catatan",
     )
     private val irreversibleEnglish = listOf(
         "pay", "payment", "purchase", "buy", "checkout", "transfer", "delete", "uninstall", "clear all",
@@ -107,11 +115,12 @@ object SensitiveWords {
         // l10n:keep external UI matcher
         "支付密码", "密码", "验证码", "校验码", "动态码", "安全码", "cvv", "cvc",
         "password", "passcode", "verification code",
+        "kata sandi", "kode verifikasi", "kode otp", "kode keamanan", "mpin",
     )
 
     /** Secret-field view-id words (`et_pwd`, `smsCode`). */
     val secretIdWords: Set<String> = setOf(
-        "password", "passwd", "pwd", "passcode", "otp", "cvv", "cvc", "smscode", "verifycode", "authcode",
+        "password", "passwd", "pwd", "passcode", "otp", "cvv", "cvc", "smscode", "verifycode", "authcode", "pin", "mpin", "sandi",
     )
 
     /**

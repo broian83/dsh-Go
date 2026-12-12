@@ -1,0 +1,10 @@
+{
+  "@@locale": "id",
+  "viewTimerAlarmText": "{length} done",
+  "viewTimerAlarmHours": "{count, plural, =1{1 hour} other{{count} hours}}",
+  "viewTimerAlarmMinutes": "{count, plural, =1{1 minute} other{{count} minutes}}",
+  "viewTimerAlarmSeconds": "{count, plural, =1{1 second} other{{count} seconds}}",
+  "viewTimerAlarmChannel": "Timers",
+  "viewTimerAlarmOff": "Notifications are off, so a timer can't tell you it's done while DSH Go is in the background",
+  "viewTimerAlarmSettings": "Turn on"
+}

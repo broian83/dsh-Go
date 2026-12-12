@@ -31,7 +31,7 @@ object AppStrings {
         (ctx.applicationContext ?: ctx)
             .getSharedPreferences(PREFS, Context.MODE_PRIVATE)
             .getString(KEY, null)
-            ?.takeIf { it == "zh" || it == "en" }
+            ?.takeIf { it == "zh" || it == "en" || it == "id" }
 
     /** True when native text comes out in English. */
     fun isEnglish(ctx: Context): Boolean =
@@ -42,7 +42,11 @@ object AppStrings {
         val app = ctx.applicationContext ?: ctx
         val lang = language(app) ?: return app
         cache?.let { (l, c) -> if (l == lang) return c }
-        val locale = if (lang == "zh") Locale.SIMPLIFIED_CHINESE else Locale.ENGLISH
+        val locale = when (lang) {
+            "zh" -> Locale.SIMPLIFIED_CHINESE
+            "id" -> Locale("id")
+            else -> Locale.ENGLISH
+        }
         val config = Configuration(app.resources.configuration).apply { setLocale(locale) }
         return app.createConfigurationContext(config).also { cache = lang to it }
     }

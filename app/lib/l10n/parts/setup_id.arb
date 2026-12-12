@@ -1,0 +1,14 @@
+{
+  "@@locale": "id",
+  "setupAppearanceTitle": "Pilih tampilan",
+  "setupAppearanceMessage": "Bisa diubah kapan saja di Pengaturan",
+  "setupLightMode": "Mode ringan",
+  "setupCapsulePreparing": "Menyiapkan runtime",
+  "setupCapsuleProgress": "Runtime {percent}%",
+  "setupCapsuleProgressSemantics": "Menyiapkan runtime, {percent}% selesai",
+  "setupCapsuleReady": "Runtime siap",
+  "setupCapsuleFailed": "Instalasi gagal",
+  "setupWaitingBody": "Berlanjut sendiri saat siap",
+  "setupNotifyWhenDone": "Kami beri tahu saat selesai",
+  "setupAwaitSignIn": "Login DeepSeek terbuka saat siap"
+}

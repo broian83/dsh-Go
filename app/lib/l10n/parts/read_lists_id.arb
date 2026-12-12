@@ -1,0 +1,6 @@
+{
+  "@@locale": "id",
+  "readListUpdating": "Updating · previous results",
+  "readListOffline": "Offline · previous results",
+  "readListFailed": "Not updated · previous results"
+}

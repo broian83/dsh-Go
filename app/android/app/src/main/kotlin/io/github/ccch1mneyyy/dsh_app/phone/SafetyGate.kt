@@ -184,10 +184,42 @@ object SafetyRules {
         // brokers
         "com.hexin.plat.android", "com.eastmoney.android.berlin", "com.lphtsccft", "com.xueqiu.android",
         "cn.futu.trader", "com.tigerbrokers.stock",
+        // Indonesia (mod): banks, e-wallets, fintech, authenticators, gov/health.
+        "com.bca.mybca.omni.android", "com.bca", "id.co.bri.brimo", "id.co.bri.ceria", "id.bmri.livin",
+        "id.bni.wondr", "src.com.bni", "com.bsm.activity2", "co.id.bankbsi.superapp",
+        "id.co.btn.mobilebanking.android", "com.dbank.mobile", "net.myinfosys.PermataMobileX",
+        "id.co.cimbniaga.mobile.android", "com.btpn.dc", "id.co.bankbkemobile.digitalbank",
+        "com.bcadigital.blu", "com.alloapp.yump", "com.jago.digitalBanking", "com.krom.android",
+        "id.co.bankfama.android", "com.uob.id.digitalbank", "id.com.uiux.mobile",
+        "com.ocbcnisp.onemobileapp", "com.panin.mobilepanin", "com.panin.mypanin", "gurilap.bjbmobile",
+        "com.bjbsmb", "com.dev.jakone.mbanking", "id.dana", "ovo.id", "com.gojek.app", "com.gojek.gopay",
+        "com.shopee.id", "com.shopeepay.id", "com.telkom.mwallet", "com.dokuwallet.android",
+        "com.bca.sakuku", "com.ada.astrapay", "com.isaku.app", "com.finaccel.android",
+        "io.silvrr.installment", "com.julofinance.juloapp", "com.fintopia.idnEasycash.google",
+        "com.adakami.dana.kredit.pinjaman", "id.flip", "ajaib.co.id", "coin.ajaib.co.id",
+        "com.bibit.bibitid", "com.stockbit.android", "com.EmasDigi", "com.bareksa.app",
+        "com.indopremier.ipot", "com.valar.pintu", "id.co.bitcoin", "com.binance.cloud.tokocrypto",
+        "com.binance.dev", "com.amarthaplus.amarthabeyond", "com.koinworks.app", "id.co.modalku.investor",
+        "com.google.android.apps.authenticator2", "com.azure.authenticator", "com.onepassword.android",
+        "com.x8bit.bitwarden", "com.bitwarden.authenticator", "com.authy.authy", "com.lastpass.lpandroid",
+        "com.dashlane", "io.ente.auth", "com.beemdevelopment.aegis", "app.bpjs.mobile", "com.bpjstku",
+        "com.telkom.tracencare", "com.icon.pln123", "com.dafturn.mypertamina",
+        "id.go.imigrasi.paspor_online", "id.qoin.korlantas.user", "id.go.pajak.djp",
+        "com.posindonesia.giropos",
     )
 
     /** WeChat: readable, every write confirmed. */
-    val DEFAULT_CONFIRM_EVERY_WRITE = listOf("com.tencent.mm")
+    val DEFAULT_CONFIRM_EVERY_WRITE = listOf(
+        "com.tencent.mm",
+        // Indonesia (mod): chat, mail, marketplace, travel, telco.
+        "com.whatsapp", "com.whatsapp.w4b", "org.telegram.messenger", "org.thoughtcrime.securesms",
+        "com.google.android.gm", "com.microsoft.office.outlook", "ch.protonmail.android",
+        "com.kai.kaiticketing", "com.telkomsel.telkomselcm", "com.tsel.telkomselku", "com.pure.indosat.care",
+        "com.linkit.bimatri", "com.axis.net", "com.tokopedia.tkpd", "com.lazada.android",
+        "blibli.mobile.commerce", "com.zhiliaoapp.musically", "com.traveloka.android",
+        "com.agoda.mobile.consumer", "com.booking", "com.grabtaxi.passenger", "com.taxsee.taxsee",
+        "sinet.startup.inDriver",
+    )
 
     fun quoteText(text: String, max: Int = 60): String {
         val t = text.replace('\n', ' ').trim()
